@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PatronAdapter")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4c50b36636eb41ca3b1bcdb020bfdeaeedf54c86")]
 [assembly: System.Reflection.AssemblyProductAttribute("PatronAdapter")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PatronAdapter")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
