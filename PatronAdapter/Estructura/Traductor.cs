@@ -8,21 +8,36 @@ namespace PatronAdapter.Estructura
 {
     public  class Traductor : IAdapter
     {
-        private readonly Spanish _espa;
+        private readonly IAdapter _iadapter;
 
-        public Traductor(Spanish espa)
+        public Traductor(IAdapter iadapter)
+
         {
-            _espa = espa;
+             _iadapter = iadapter;
+        }
+
+        public IAdapter idioma(IAdapter cambioIdioma) { 
+            return  cambioIdioma;
         }
 
         public string Answer(string respuesta)
         {
-          return _espa .Answer(respuesta);
+          return _iadapter.Answer(respuesta);
         }
 
         public string Ask(string preguntar)
         {
-            return _espa.Ask(preguntar);
+            return _iadapter.Ask(preguntar);
+        }
+
+        public string Answer(string respuesta, IAdapter idioma)
+        {
+            return idioma.Answer(respuesta);
+        }
+
+        public string Ask(string preguntar, IAdapter idioma)
+        {
+            return idioma.Ask(preguntar);
         }
 
 
