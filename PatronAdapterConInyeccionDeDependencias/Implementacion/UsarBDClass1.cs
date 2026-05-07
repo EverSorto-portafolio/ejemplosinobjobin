@@ -19,11 +19,11 @@ namespace PatronAdapterConInyeccionDeDependencias.Implementacion
 
         public void Guardar() { 
             _userDB.guardar();
-            Console.WriteLine("se insertoCon exito");
+            //Console.WriteLine("se insertoCon exito");
         }
         public void Eliminar() {
             _userDB.eliminar();
-            Console.WriteLine("Se elimino con Exito");
+          //  Console.WriteLine("Se elimino con Exito");
         }
     }
 }

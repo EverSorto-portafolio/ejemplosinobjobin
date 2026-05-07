@@ -4,7 +4,15 @@ using System.Text;
 
 namespace PatronAdapterConInyeccionDeDependencias.Implementacion
 {
-    internal class ClaseLegada
+    public  class ClaseLegada
     {
+        public void Guardar()
+        {
+            Console.WriteLine("se insertoCon exito");
+        }
+        public void Eliminar()
+        {
+            Console.WriteLine("Se elimino con Exito");
+        }
     }
 }

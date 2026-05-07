@@ -4,7 +4,9 @@ using System.Text;
 
 namespace PatronAdapterConInyeccionDeDependencias.interfaceIDB
 {
-    internal interface IDB
+    public  interface IDB
     {
+       public  void guardar();
+       public  void eliminar();
     }
 }

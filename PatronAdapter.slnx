@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="PatronAdapter/PatronAdapter.csproj" />
+  <Project Path="PatronAdapterConInyeccionDeDependencias/PatronAdapterConInyeccionDeDependencias.csproj" Id="29c9d1c0-3ca3-4c8f-9d44-c3a57b804ecd" />
 </Solution>
